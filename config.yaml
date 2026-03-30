@@ -1,0 +1,28 @@
+
+appium:
+  server: "http://localhost:4723/wd/hub"
+  platformName: "Android"
+  platformVersion: "9"
+  deviceName: "emulator-5554"
+
+app:
+  appPackage: "com.bkjapp.global.test"
+  appActivity: "com.bkjapp.global.MainActivity"
+  noReset: true
+  appWaitActivity: "*"
+  unicodeKeyboard: true                   # 开启 Appium 隐形输入法
+  resetKeyboard: true
+
+login:
+  username: "testopen@ceshi.com"
+  password: "Qwer123456"
+  otpkey: "AMKVWFACBATUWEIQ"
+
+
+
+#{
+#  "platformName": "Android",
+#  "deviceName": "127.0.0.1:5555",
+#  "appPackage": "com.bkjapp.global.test",
+#  "appActivity": "com.bkjapp.global.MainActivity"
+#}
